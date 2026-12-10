@@ -27,7 +27,7 @@ an artifact data management programmed by C++
 重量 float（检测采用3θ原则）
 完整程度 float（合法的完整度是百分数类型,0%~100%）
 
-# 一个字段的结构事例：
+# 一个字段的结构示例：
 Artifact tmp
 tmp.name,tmp.unearth.year,tmp.unearth.month,tmp.unearth.day,tmp.region,tmp.era,tmp.type,tmp.material,tmp.width,tmp.height,tmp.weight,tmp.sound
 
